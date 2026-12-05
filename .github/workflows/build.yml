@@ -24,6 +24,8 @@ jobs:
           cp -f pubspec.yaml build_app/pubspec.yaml
           rm -rf build_app/lib build_app/test
           cp -r lib build_app/lib
+          sed -i 's/android:label="planner"/android:label="سیوندی پلنر"/' build_app/android/app/src/main/AndroidManifest.xml
+          sed -i 's/L"planner"/L"\\u0633\\u06cc\\u0648\\u0646\\u062f\\u06cc \\u067e\\u0644\\u0646\\u0631"/' build_app/windows/runner/main.cpp
       - name: Build APK
         working-directory: build_app
         run: |
@@ -48,6 +50,8 @@ jobs:
           cp -f pubspec.yaml build_app/pubspec.yaml
           rm -rf build_app/lib build_app/test
           cp -r lib build_app/lib
+          sed -i 's/android:label="planner"/android:label="سیوندی پلنر"/' build_app/android/app/src/main/AndroidManifest.xml
+          sed -i 's/L"planner"/L"\\u0633\\u06cc\\u0648\\u0646\\u062f\\u06cc \\u067e\\u0644\\u0646\\u0631"/' build_app/windows/runner/main.cpp
       - name: Build Windows
         working-directory: build_app
         run: |
